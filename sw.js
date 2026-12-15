@@ -1,4 +1,6 @@
-const CACHE_NAME = "aprax-v1.2";
+const CACHE_NAME = "aprax-v1.2-update-notice";
+const BUILD_ID = "library-update-notice-20261215";
+const RELEASED_AT = "2026-12-15T18:50:00Z";
 const APP_FILES = [
   "./",
   "./index.html",
@@ -9,7 +11,14 @@ const APP_FILES = [
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_FILES)));
-  self.skipWaiting();
+});
+
+self.addEventListener("message", (event) => {
+  if (event.data?.type === "GET_UPDATE_INFO") {
+    event.source?.postMessage({ type: "UPDATE_INFO", buildId: BUILD_ID, releasedAt: RELEASED_AT });
+  } else if (event.data?.type === "ACTIVATE_UPDATE") {
+    self.skipWaiting();
+  }
 });
 
 self.addEventListener("activate", (event) => {

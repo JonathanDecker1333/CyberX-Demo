@@ -6,7 +6,8 @@
   <meta name="theme-color" content="#4f46e5">
   <meta name="description" content="Aprax v1.2, a 2026-2027 multidisciplinary learning library">
   <meta name="application-version" content="1.2">
-  <title>Aprax v1.2 — 2026-2027 Learning Library</title>
+  <meta name="application-build" content="library-update-notice-20261215">
+  <title>Aprax — 2026-2027 Learning Library</title>
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="aprax-icon.svg" type="image/svg+xml">
   <style>
@@ -55,6 +56,13 @@
     .install-btn { display: inline-flex; align-items: center; justify-content: center; cursor: pointer; background: linear-gradient(135deg, #5148d7, #7a4be0); border-color: transparent; color: #fff; padding-inline: 1rem; }
     .install-btn:hover { background: linear-gradient(135deg, #4037bd, #6538ca); color: #fff; }
     .install-help { flex-basis: 100%; color: var(--muted); font-size: 0.78rem; text-align: right; }
+    .update-notice { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 1100; width: min(440px, calc(100vw - 2rem)); padding: 1.15rem; background: #fff; border: 1px solid var(--border); border-top: 4px solid var(--accent); border-radius: 16px; box-shadow: 0 18px 55px rgba(27, 35, 72, 0.2); }
+    .update-notice h2 { font-size: 1.05rem; margin-bottom: 0.35rem; }
+    .update-notice p { color: var(--muted); font-size: 0.88rem; }
+    .update-actions { display: flex; justify-content: flex-end; gap: 0.55rem; margin-top: 1rem; }
+    .update-actions button { border: 1px solid var(--border); border-radius: 999px; padding: 0.5rem 0.85rem; background: #fff; color: var(--text); font-weight: 650; cursor: pointer; }
+    .update-actions .update-now { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .update-actions button:disabled { cursor: wait; opacity: 0.7; }
 
     /* Hero */
     .hero { text-align: center; padding: 5.5rem 5% 3rem; max-width: 1050px; margin: 0 auto; }
@@ -168,7 +176,7 @@
     </a>
 
     <div class="header-right">
-      <div class="author-badge"><strong>Aprax v1.2</strong> | 2026-2027 Edition | Author: <strong>Jonathan Decker</strong></div>
+      <div class="author-badge">2026-2027 Edition | Author: <strong>Jonathan Decker</strong></div>
       <a href="#channels" class="btn-nav">Learning Channels</a>
       <a href="#os-downloads" class="btn-nav">OS ISO Downloads</a>
       <a href="#languages" class="btn-nav">Programming Languages</a>
@@ -710,14 +718,32 @@ audit_target(target, ports)</code></pre>
     </div>
 
     <div class="footer-copy">
-      <p>&copy; 2026-2027 <strong>Aprax v1.2</strong>. Created by Jonathan Decker. Dedicated to open knowledge across science, history, and technology.</p>
+      <p>&copy; 2026-2027 <strong>Aprax</strong>. Created by Jonathan Decker. Dedicated to open knowledge across science, history, and technology.</p>
     </div>
   </footer>
+
+  <aside id="update-notice" class="update-notice" role="status" aria-live="polite" hidden>
+    <h2>Aprax has an update</h2>
+    <p id="update-message">New learning resources and improvements are ready. Update now or keep using this version. This reminder stays for three days.</p>
+    <div class="update-actions">
+      <button id="update-later" type="button">Not now</button>
+      <button id="update-now" class="update-now" type="button">Update now</button>
+    </div>
+  </aside>
 
   <script>
     let installPrompt = null;
     const installButton = document.getElementById("install-aprax");
     const installHelp = document.getElementById("install-help");
+    const updateNotice = document.getElementById("update-notice");
+    const updateMessage = document.getElementById("update-message");
+    const updateNowButton = document.getElementById("update-now");
+    const updateLaterButton = document.getElementById("update-later");
+    const applicationBuild = document.querySelector('meta[name="application-build"]').content;
+    const updateGracePeriod = 3 * 24 * 60 * 60 * 1000;
+    let updateWorker = null;
+    let updateBuildId = null;
+    let shouldReloadAfterUpdate = false;
 
     document.querySelectorAll(".card").forEach((card, index) => {
       const title = card.querySelector(".card-title")?.textContent.trim() || "topic";
@@ -761,13 +787,91 @@ audit_target(target, ports)</code></pre>
       installHelp.hidden = true;
     });
 
+    function handleWorkerMessage(event) {
+      const update = event.data;
+      if (update?.type !== "UPDATE_INFO" || update.buildId === applicationBuild) return;
+
+      const releaseTime = Date.parse(update.releasedAt);
+      if (!Number.isFinite(releaseTime)) {
+        console.error("Aprax update metadata has an invalid release date.");
+        return;
+      }
+
+      if (Date.now() >= releaseTime + updateGracePeriod) return;
+
+      const dismissedKey = `aprax-update-dismissed:${update.buildId}`;
+      if (sessionStorage.getItem(dismissedKey)) return;
+
+      updateWorker = event.source;
+      updateBuildId = update.buildId;
+      updateNotice.hidden = false;
+    }
+
+    updateLaterButton.addEventListener("click", () => {
+      if (updateBuildId) {
+        sessionStorage.setItem(`aprax-update-dismissed:${updateBuildId}`, "true");
+      }
+      updateNotice.hidden = true;
+    });
+
+    updateNowButton.addEventListener("click", async () => {
+      const registration = await navigator.serviceWorker.getRegistration();
+      const waitingWorker = updateWorker || registration?.waiting;
+      if (!waitingWorker) {
+        updateMessage.textContent = "The update is not ready yet. Reconnect to the internet and try again.";
+        return;
+      }
+
+      shouldReloadAfterUpdate = true;
+      updateNowButton.disabled = true;
+      updateLaterButton.disabled = true;
+      updateMessage.textContent = "Installing the update...";
+      waitingWorker.postMessage({ type: "ACTIVATE_UPDATE" });
+    });
+
     if (window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone) {
       installButton.hidden = true;
     }
 
     if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.addEventListener("message", handleWorkerMessage);
+      navigator.serviceWorker.addEventListener("controllerchange", () => {
+        if (shouldReloadAfterUpdate) window.location.reload();
+      });
+
+      async function checkForServiceWorkerUpdate(registration) {
+        if (registration.waiting) {
+          registration.waiting.postMessage({ type: "GET_UPDATE_INFO" });
+        }
+        if (!navigator.onLine) return;
+
+        try {
+          await registration.update();
+        } catch (error) {
+          console.error("Aprax could not check for an update.", error);
+        }
+        if (registration.waiting) {
+          registration.waiting.postMessage({ type: "GET_UPDATE_INFO" });
+        }
+      }
+
       window.addEventListener("load", () => {
-        navigator.serviceWorker.register("./sw.js").catch((error) => {
+        navigator.serviceWorker.register("./sw.js").then((registration) => {
+          registration.addEventListener("updatefound", () => {
+            const installingWorker = registration.installing;
+            if (!installingWorker) return;
+            installingWorker.addEventListener("statechange", () => {
+              if (installingWorker.state === "installed" && navigator.serviceWorker.controller) {
+                (registration.waiting || installingWorker).postMessage({ type: "GET_UPDATE_INFO" });
+              }
+            });
+          });
+
+          window.addEventListener("online", () => checkForServiceWorkerUpdate(registration));
+          window.addEventListener("focus", () => checkForServiceWorkerUpdate(registration));
+          window.setInterval(() => checkForServiceWorkerUpdate(registration), 6 * 60 * 60 * 1000);
+          checkForServiceWorkerUpdate(registration);
+        }).catch((error) => {
           console.error("Aprax offline support could not be enabled.", error);
         });
       });

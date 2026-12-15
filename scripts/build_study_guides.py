@@ -47,7 +47,7 @@ def make_page(number: int, guide: tuple[str, str, str, tuple[str, ...]]) -> byte
     title, category, summary, bullets = guide
     commands = [
         "q 0.31 0.27 0.84 rg 0 760 612 32 re f Q",
-        text_command(48, 724, 10, "F2", "APRAX V1.2  /  2026-2027 STUDY GUIDE", "0.31 0.27 0.84"),
+        text_command(48, 724, 10, "F2", "APRAX  /  2026-2027 STUDY GUIDE", "0.31 0.27 0.84"),
         text_command(48, 690, 10, "F2", category.upper(), "0.40 0.45 0.56"),
     ]
 

@@ -1,7 +1,7 @@
 {
   "name": "Aprax Learning Library",
   "short_name": "Aprax",
-  "description": "Aprax v1.2, 2026-2027 multidisciplinary learning library",
+  "description": "Aprax 2026-2027 multidisciplinary learning library",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
