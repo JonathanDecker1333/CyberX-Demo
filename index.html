@@ -3,91 +3,97 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080b0f">
-  <meta name="description" content="Aprax 2026-2027 multidisciplinary learning library">
-  <title>Aprax — 2026-2027 Learning Library</title>
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="description" content="Aprax v1.2, a 2026-2027 multidisciplinary learning library">
+  <meta name="application-version" content="1.2">
+  <title>Aprax v1.2 — 2026-2027 Learning Library</title>
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="aprax-icon.svg" type="image/svg+xml">
   <style>
     :root {
-      --bg: #080b0f;
-      --card-bg: #131720;
-      --code-bg: #0d1117;
-      --border: #262c36;
-      --accent: #00f2fe;
-      --accent-purple: #7928ca;
-      --text: #f0f6fc;
-      --muted: #8b949e;
-      --success: #00e676;
+      --bg: #f4f6fb;
+      --card-bg: #ffffff;
+      --code-bg: #111827;
+      --border: #e2e7f0;
+      --accent: #4f46e5;
+      --accent-purple: #8b5cf6;
+      --text: #182033;
+      --muted: #657187;
+      --success: #16835d;
       --keyword: #ff7b72;
       --string: #a5d6ff;
-      --comment: #8b949e;
+      --comment: #9aa8bb;
       --function: #d2a8ff;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body { background-color: var(--bg); color: var(--text); line-height: 1.6; }
+    html { scroll-behavior: smooth; }
+    body { background: radial-gradient(ellipse at 50% 0, #e8eaff 0, var(--bg) 42rem); color: var(--text); line-height: 1.6; }
 
     /* Header */
     header {
       display: flex; justify-content: space-between; align-items: center;
-      padding: 1.2rem 5%; border-bottom: 1px solid var(--border);
-      background: rgba(8, 11, 15, 0.95); backdrop-filter: blur(12px);
+      padding: 0.85rem 5%; border-bottom: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(16px);
       position: sticky; top: 0; z-index: 100; flex-wrap: wrap; gap: 1rem;
+      box-shadow: 0 6px 24px rgba(34, 45, 80, 0.06);
     }
 
-    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); flex: 0 0 auto; }
     .brand-title { font-size: 1.6rem; font-weight: 800; }
-    .brand-title span { background: linear-gradient(135deg, #00f2fe, #7928ca); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
 
-    .header-right { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
-    .author-badge { font-size: 0.85rem; color: var(--muted); border-right: 1px solid var(--border); padding-right: 1rem; }
+    .header-right { display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; margin-left: auto; justify-content: flex-end; }
+    .author-badge { font-size: 0.78rem; color: var(--muted); border-right: 1px solid var(--border); padding-right: 0.8rem; margin-right: 0.2rem; }
     .author-badge strong { color: var(--accent); }
 
     .btn-nav {
-      background: rgba(0, 242, 254, 0.1); border: 1px solid var(--accent);
-      color: var(--accent); padding: 0.4rem 0.9rem; border-radius: 6px;
-      font-size: 0.85rem; font-weight: 600; text-decoration: none; transition: 0.2s;
+      background: #f4f5ff; border: 1px solid #e0e3ff;
+      color: #4140a5; padding: 0.48rem 0.78rem; border-radius: 999px;
+      font-size: 0.8rem; font-weight: 650; text-decoration: none; transition: 0.2s;
     }
-    .btn-nav:hover { background: var(--accent); color: #000; }
-    .install-btn { display: none; cursor: pointer; }
+    .btn-nav:hover { background: #e8eaff; border-color: #bfc5ff; color: #262568; }
+    .install-btn { display: inline-flex; align-items: center; justify-content: center; cursor: pointer; background: linear-gradient(135deg, #5148d7, #7a4be0); border-color: transparent; color: #fff; padding-inline: 1rem; }
+    .install-btn:hover { background: linear-gradient(135deg, #4037bd, #6538ca); color: #fff; }
+    .install-help { flex-basis: 100%; color: var(--muted); font-size: 0.78rem; text-align: right; }
 
     /* Hero */
-    .hero { text-align: center; padding: 4rem 5% 2rem; max-width: 1000px; margin: 0 auto; }
-    .hero h1 { font-size: 3rem; font-weight: 800; line-height: 1.2; margin-bottom: 1.2rem; }
-    .hero h1 span { background: linear-gradient(90deg, #00f2fe, #7928ca, #00f2fe); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-    .hero p { font-size: 1.15rem; color: var(--muted); margin-bottom: 1.5rem; }
+    .hero { text-align: center; padding: 5.5rem 5% 3rem; max-width: 1050px; margin: 0 auto; }
+    .hero h1 { font-size: clamp(2.35rem, 5vw, 4.2rem); font-weight: 850; letter-spacing: -0.055em; line-height: 1.08; margin-bottom: 1.2rem; }
+    .hero h1 span { display: block; color: var(--accent); font-size: 0.68em; letter-spacing: -0.035em; margin-top: 0.3rem; }
+    .hero p { font-size: 1.08rem; color: var(--muted); margin: 0 auto 1.5rem; max-width: 720px; }
 
-    section { max-width: 1250px; margin: 0 auto; padding: 3rem 5%; }
-    .section-title { font-size: 2.2rem; margin-bottom: 0.5rem; text-align: center; }
+    section { max-width: 1320px; margin: 0 auto; padding: 3.5rem 5%; scroll-margin-top: 7rem; }
+    .section-title { font-size: clamp(1.8rem, 3vw, 2.35rem); letter-spacing: -0.035em; margin-bottom: 0.5rem; text-align: center; }
     .section-subtitle { text-align: center; color: var(--muted); margin-bottom: 2.5rem; }
 
-    .cat-title { font-size: 1.3rem; color: var(--accent); margin: 2.5rem 0 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; display: flex; justify-content: space-between; align-items: center; }
+    .cat-title { font-size: 1.15rem; color: var(--accent); margin: 2.5rem 0 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.65rem; display: flex; justify-content: space-between; align-items: center; }
 
     /* Grids & Cards */
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
-    .card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; transition: 0.3s; position: relative; }
-    .card:hover { border-color: var(--accent); transform: translateY(-4px); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.15rem; }
+    .card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 1.45rem; transition: 0.25s ease; position: relative; box-shadow: 0 8px 26px rgba(32, 43, 76, 0.045); }
+    .card:hover { border-color: #b9bdf7; transform: translateY(-4px); box-shadow: 0 16px 34px rgba(55, 59, 130, 0.11); }
 
     .card-header { display: flex; align-items: center; gap: 12px; margin-bottom: 0.8rem; }
-    .card-title { font-size: 1.2rem; font-weight: 700; color: #fff; }
+    .card-title { font-size: 1.2rem; font-weight: 750; color: var(--text); }
 
     .card-desc { font-size: 0.88rem; color: var(--muted); margin-bottom: 1rem; }
 
     .link-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
-    .link-list a { color: var(--accent); text-decoration: none; font-size: 0.88rem; font-weight: 500; transition: 0.2s; display: inline-flex; align-items: center; gap: 6px; }
-    .link-list a:hover { color: #fff; text-decoration: underline; }
+    .link-list a { color: #4b49bd; text-decoration: none; font-size: 0.88rem; font-weight: 550; transition: 0.2s; display: inline-flex; align-items: center; gap: 6px; }
+    .link-list a:hover { color: #302ba1; text-decoration: underline; }
+    .pdf-link { display: inline-flex; align-items: center; gap: 0.45rem; margin-top: 1.15rem; padding: 0.45rem 0.7rem; border-radius: 8px; border: 1px solid #e2e4ff; background: #f6f6ff; color: #4b49bd; text-decoration: none; font-size: 0.78rem; font-weight: 700; }
+    .pdf-link:hover { background: #ededff; border-color: #c6c8ff; }
 
     /* Directory Tables / Grid Lists */
     .directory-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 0.8rem; margin-top: 1rem; }
-    .dir-link { display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgba(255,255,255,0.03); padding: 0.8rem 1rem; border-radius: 8px; border: 1px solid var(--border); color: var(--text); text-decoration: none; font-size: 0.88rem; text-align: center; transition: 0.2s; gap: 4px; }
-    .dir-link:hover { border-color: var(--accent); color: var(--accent); background: rgba(0,242,254,0.05); transform: translateY(-2px); }
+    .dir-link { display: flex; flex-direction: column; align-items: center; justify-content: center; background: #f9faff; padding: 0.8rem 1rem; border-radius: 10px; border: 1px solid var(--border); color: var(--text); text-decoration: none; font-size: 0.88rem; text-align: center; transition: 0.2s; gap: 4px; }
+    .dir-link:hover { border-color: var(--accent); color: var(--accent); background: #f1f1ff; transform: translateY(-2px); }
     .dir-link span.sub { font-size: 0.72rem; color: var(--muted); }
 
     /* Code & Cheat Sheet Styling */
-    .cheat-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 1.2rem; display: flex; flex-direction: column; gap: 0.8rem; }
+    .cheat-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 1.2rem; display: flex; flex-direction: column; gap: 0.8rem; box-shadow: 0 8px 26px rgba(32, 43, 76, 0.045); }
     .cheat-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
-    .lang-badge { background: rgba(0, 242, 254, 0.15); color: var(--accent); font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 4px; text-transform: uppercase; }
+    .lang-badge { background: rgba(79, 70, 229, 0.1); color: var(--accent); font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 4px; text-transform: uppercase; }
 
     pre.code-block {
       background: var(--code-bg);
@@ -107,21 +113,37 @@
     .f { color: var(--function); }
 
     /* Footer */
-    footer { border-top: 1px solid var(--border); background: #040608; padding: 4rem 5% 2rem; margin-top: 4rem; }
+    footer { border-top: 1px solid #20293b; background: #111827; color: #e8ecf5; padding: 4rem 5% 2rem; margin-top: 4rem; }
     .footer-content { max-width: 1250px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2.5rem; margin-bottom: 3rem; }
     .footer-col h4 { color: #fff; margin-bottom: 1.2rem; font-size: 1.1rem; }
     .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
-    .footer-col a { color: var(--muted); text-decoration: none; font-size: 0.9rem; transition: 0.2s; }
-    .footer-col a:hover { color: var(--accent); }
+    .footer-col a { color: #b6c0d0; text-decoration: none; font-size: 0.9rem; transition: 0.2s; }
+    .footer-col a:hover { color: #aaa7ff; }
 
     .author-box {
-      background: rgba(0,242,254,0.05); border: 1px solid var(--accent);
-      border-radius: 12px; padding: 2rem; text-align: center; max-width: 800px; margin: 0 auto 3rem;
+      background: #192236; border: 1px solid #3c4561;
+      border-radius: 16px; padding: 2rem; text-align: center; max-width: 800px; margin: 0 auto 3rem;
     }
-    .author-box h3 { color: var(--accent); margin-bottom: 0.5rem; font-size: 1.4rem; }
-    .author-box p { color: var(--text); font-size: 1rem; }
+    .author-box h3 { color: #b5baff; margin-bottom: 0.5rem; font-size: 1.4rem; }
+    .author-box p { color: #e8ecf5; font-size: 1rem; }
 
-    .footer-copy { text-align: center; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); padding-top: 2rem; }
+    .footer-copy { text-align: center; color: #aeb8ca; font-size: 0.85rem; border-top: 1px solid #30394b; padding-top: 2rem; }
+
+    @media (max-width: 900px) {
+      header { align-items: flex-start; }
+      .header-right { width: 100%; justify-content: flex-start; margin-left: 0; }
+      .author-badge { width: 100%; border-right: 0; border-bottom: 1px solid var(--border); padding: 0 0 0.55rem; }
+      .install-help { text-align: left; }
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 0.8rem 5%; }
+      .header-right { gap: 0.45rem; }
+      .btn-nav { font-size: 0.76rem; padding: 0.42rem 0.65rem; }
+      .hero { padding-top: 3.5rem; }
+      section { padding-block: 2.5rem; }
+      .cat-title { align-items: flex-start; gap: 0.75rem; }
+    }
   </style>
 </head>
 <body>
@@ -146,12 +168,13 @@
     </a>
 
     <div class="header-right">
-      <div class="author-badge">2026-2027 Edition | Author: <strong>Jonathan Decker</strong></div>
+      <div class="author-badge"><strong>Aprax v1.2</strong> | 2026-2027 Edition | Author: <strong>Jonathan Decker</strong></div>
       <a href="#channels" class="btn-nav">Learning Channels</a>
       <a href="#os-downloads" class="btn-nav">OS ISO Downloads</a>
       <a href="#languages" class="btn-nav">Programming Languages</a>
       <a href="#cheatsheets" class="btn-nav">Code Snippets</a>
       <button id="install-aprax" class="btn-nav install-btn" type="button">Install Aprax</button>
+      <p id="install-help" class="install-help" aria-live="polite" hidden></p>
     </div>
   </header>
 
@@ -409,7 +432,7 @@
 
       <!-- Universal Programming Languages Cheat Sheet & Wikipedia Directory -->
       <div style="background:var(--card-bg); border:1px solid var(--border); border-radius:12px; padding:2rem; margin-top:2.5rem;">
-        <h3 style="color:#fff; margin-bottom:0.5rem;"> Universal Programming Language Cheat Sheet Directory</h3>
+        <h3 style="color:var(--text); margin-bottom:0.5rem;">Universal Programming Language Cheat Sheet Directory</h3>
         <p style="color:var(--muted); font-size:0.9rem; margin-bottom: 1rem;">Click any language below to open its syntax cheat sheet and quick reference portal:</p>
 
         <div class="directory-grid">
@@ -505,7 +528,7 @@
             <strong>TypeScript</strong>
             <span class="sub"> Cheat Sheet</span>
           </a>
-          <a href="https://learnxinyminutes.com/" target="_blank" class="dir-link" style="grid-column: span 2; background: rgba(0,242,254,0.1); border-color: var(--accent);">
+          <a href="https://learnxinyminutes.com/" target="_blank" class="dir-link" style="grid-column: span 2; background: #f1f1ff; border-color: var(--accent);">
             <strong style="color:var(--accent);">+ View Learn X in Y Minutes (All Languages) &rarr;</strong>
             <span class="sub" style="color:var(--accent);">Full Index</span>
           </a>
@@ -590,7 +613,7 @@
         <!-- Bash Snippet -->
         <div class="cheat-card">
           <div class="cheat-header">
-            <h3 style="color:#fff;">Bash Scripting</h3>
+            <h3 style="color:var(--text);">Bash Scripting</h3>
             <span class="lang-badge">Automation</span>
           </div>
           <pre class="code-block"><code><span class="c">#!/bin/bash</span>
@@ -610,7 +633,7 @@ SERVERS=(<span class="s">"10.0.0.1"</span> <span class="s">"10.0.0.2"</span>)
         <!-- Python Snippet -->
         <div class="cheat-card">
           <div class="cheat-header">
-            <h3 style="color:#fff;">Python 3</h3>
+            <h3 style="color:var(--text);">Python 3</h3>
             <span class="lang-badge">Scripting</span>
           </div>
           <pre class="code-block"><code>target = <span class="s">"127.0.0.1"</span>
@@ -628,7 +651,7 @@ audit_target(target, ports)</code></pre>
         <!-- Go Snippet -->
         <div class="cheat-card">
           <div class="cheat-header">
-            <h3 style="color:#fff;">Go (Golang)</h3>
+            <h3 style="color:var(--text);">Go (Golang)</h3>
             <span class="lang-badge">Backend</span>
           </div>
           <pre class="code-block"><code><span class="k">package</span> main
@@ -687,36 +710,66 @@ audit_target(target, ports)</code></pre>
     </div>
 
     <div class="footer-copy">
-      <p>&copy; 2026-2027 <strong>Aprax</strong>. Created by Jonathan Decker. Dedicated to open knowledge across science, history, and technology.</p>
+      <p>&copy; 2026-2027 <strong>Aprax v1.2</strong>. Created by Jonathan Decker. Dedicated to open knowledge across science, history, and technology.</p>
     </div>
   </footer>
 
   <script>
     let installPrompt = null;
     const installButton = document.getElementById("install-aprax");
+    const installHelp = document.getElementById("install-help");
+
+    document.querySelectorAll(".card").forEach((card, index) => {
+      const title = card.querySelector(".card-title")?.textContent.trim() || "topic";
+      const pdfLink = document.createElement("a");
+      pdfLink.className = "pdf-link";
+      pdfLink.href = `study-guides.pdf#page=${index + 1}`;
+      pdfLink.target = "_blank";
+      pdfLink.rel = "noopener";
+      pdfLink.textContent = "Brief PDF guide";
+      pdfLink.setAttribute("aria-label", `Open the brief PDF guide for ${title}`);
+      card.append(pdfLink);
+    });
 
     window.addEventListener("beforeinstallprompt", (event) => {
       event.preventDefault();
       installPrompt = event;
-      installButton.style.display = "inline-block";
     });
 
     installButton.addEventListener("click", async () => {
-      if (!installPrompt) return;
-      installPrompt.prompt();
-      await installPrompt.userChoice;
+      if (!installPrompt) {
+        installHelp.textContent = "Choose Install app or Add to Home Screen from your browser menu to install Aprax.";
+        installHelp.hidden = false;
+        return;
+      }
+
+      const prompt = installPrompt;
       installPrompt = null;
-      installButton.style.display = "none";
+      await prompt.prompt();
+      const choice = await prompt.userChoice;
+      if (choice.outcome === "accepted") {
+        installButton.hidden = true;
+      } else {
+        installHelp.textContent = "Installation was canceled. You can try again from your browser menu.";
+        installHelp.hidden = false;
+      }
     });
 
     window.addEventListener("appinstalled", () => {
       installPrompt = null;
-      installButton.style.display = "none";
+      installButton.hidden = true;
+      installHelp.hidden = true;
     });
+
+    if (window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone) {
+      installButton.hidden = true;
+    }
 
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", () => {
-        navigator.serviceWorker.register("./sw.js").catch(() => {});
+        navigator.serviceWorker.register("./sw.js").catch((error) => {
+          console.error("Aprax offline support could not be enabled.", error);
+        });
       });
     }
   </script>

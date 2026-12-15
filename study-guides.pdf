@@ -1,0 +1,826 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 36 0 R 38 0 R 40 0 R 42 0 R 44 0 R 46 0 R 48 0 R 50 0 R 52 0 R 54 0 R] /Count 25 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 1634 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (OPERATING SYSTEMS / DESKTOP) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Microsoft Windows) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A concise orientation to current Windows editions, system settings, file management,) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (and the role of Windows in personal and enterprise computing.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Compare Windows desktop and server editions.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Review files, users, updates, and basic system settings.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Explore how WSL connects Windows with Linux tools.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1614 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (OPERATING SYSTEMS / APPLE PLATFORMS) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Apple macOS & iOS) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (An overview of Apple's operating-system family, its Unix foundations, device) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (ecosystem, and official developer resources.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Distinguish macOS, iOS, and their target devices.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Review the Darwin and Unix foundations of macOS.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Find current platform and developer documentation.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1624 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (OPERATING SYSTEMS / MOBILE AND WEB) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Android & ChromeOS) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A short introduction to Android and ChromeOS, their Linux foundations, and the tools) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (used to build and manage apps.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Compare Android mobile devices with ChromeOS computers.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Review the Android SDK and platform version resources.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Learn how ChromeOS Flex supports compatible computers.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 1630 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (OPERATING SYSTEMS / LINUX) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Kali Linux) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (An introduction to Kali Linux, a Debian-based distribution for authorized security) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (testing, digital forensics, and security education.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Understand Kali's Debian base and specialist purpose.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Use the official installation and documentation guides.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Practice only in systems you own or are authorized to test.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (4) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 1624 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (OPERATING SYSTEMS / LINUX) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Parrot Security OS) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A concise overview of Parrot OS, its security and privacy focus, and how its) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (official documentation supports safe learning.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Compare security, privacy, and general-purpose editions.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Review official installation and documentation resources.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Use a legal lab environment for security exercises.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (5) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 1591 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (OPERATING SYSTEMS / LINUX) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Ubuntu & Debian) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A quick comparison of two influential Debian-family Linux distributions used on) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (desktops, servers, and cloud systems.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Review Debian's stable release approach.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Explore Ubuntu desktop and server use cases.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Learn package management and long-term support concepts.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (6) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 1632 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (OPERATING SYSTEMS / LINUX) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Arch Linux & Fedora) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (An introduction to Arch's rolling-release model and Fedora's community-driven) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (releases, with emphasis on updates and system administration.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Compare rolling releases with time-based releases.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Review official installation and release documentation.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Understand package updates and system maintenance.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (7) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 1591 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (OPERATING SYSTEMS / HISTORY) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (UNIX & BSD Pioneers) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A brief historical guide to Unix and BSD, the systems and ideas that shaped modern) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (multiuser operating systems.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Trace the influence of early Unix and BSD.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Compare the roles of FreeBSD and OpenBSD today.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Use historical archives to explore primary sources.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (8) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 1617 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (OPERATING SYSTEMS / HISTORY) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (MS-DOS & CP/M) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A short guide to the command-line operating systems that helped define early) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (personal computing and software distribution.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Compare CP/M and MS-DOS in early personal computers.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Review command-line interfaces and disk-based workflows.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Explore FreeDOS as a modern open-source continuation.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (9) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Length 1624 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (OPERATING SYSTEMS / HISTORY) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Early Mainframe OS \(1950s - 60s\)) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (An introduction to early batch and time-sharing systems, including the ideas that) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (led to modern operating systems.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Review batch processing and early job scheduling.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Explore IBM OS/360 and its historical context.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Learn how Multics influenced later operating-system design.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (10) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
+endobj
+25 0 obj
+<< /Length 1614 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (PROGRAMMING LANGUAGES) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Python) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A compact Python learning outline covering readable syntax, core data structures,) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (functions, modules, and practical automation.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Practice variables, conditions, loops, and functions.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Use lists, dictionaries, and modules to organize programs.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Build small data or automation projects and test them.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (11) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 25 0 R >>
+endobj
+27 0 obj
+<< /Length 1597 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (PROGRAMMING LANGUAGES) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Bash / Shell Scripting) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A practical introduction to shell commands and scripts for automating repeatable) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (tasks on Unix-like systems.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Practice paths, pipes, redirection, and command options.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Use variables, conditionals, and loops in scripts.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Quote inputs and check command exit statuses.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (12) Tj ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 27 0 R >>
+endobj
+29 0 obj
+<< /Length 1604 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (PROGRAMMING LANGUAGES) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Go \(Golang\)) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A short guide to Go's compiled workflow, packages, static types, error handling, and) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (built-in concurrency primitives.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Create a module and organize code into packages.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Practice structs, interfaces, and explicit error handling.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Explore goroutines and channels with small examples.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (13) Tj ET
+endstream
+endobj
+30 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 29 0 R >>
+endobj
+31 0 obj
+<< /Length 1599 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (PROGRAMMING LANGUAGES) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (C Language) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (An introduction to C programming, from compilation and functions to pointers,) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (memory, and portable systems code.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Compile a small program and understand its build steps.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Practice arrays, pointers, and function interfaces.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Use bounds checks and sanitizers while learning memory.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (14) Tj ET
+endstream
+endobj
+32 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 31 0 R >>
+endobj
+33 0 obj
+<< /Length 1572 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (PROGRAMMING LANGUAGES) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (C++) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A concise C++ learning path covering modern language fundamentals, the standard) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (library, resource ownership, and compilation.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Practice types, functions, classes, and templates.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Use standard containers and algorithms.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Learn RAII and safe resource ownership.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (15) Tj ET
+endstream
+endobj
+34 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 33 0 R >>
+endobj
+35 0 obj
+<< /Length 1573 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (PROGRAMMING LANGUAGES) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Rust) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A quick introduction to Rust's ownership model, type system, Cargo workflow, and) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (memory-safe systems programming.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Create and build a project with Cargo.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Practice ownership, borrowing, and pattern matching.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Use Result and Option to handle expected failures.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (16) Tj ET
+endstream
+endobj
+36 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 35 0 R >>
+endobj
+37 0 obj
+<< /Length 1583 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (PROGRAMMING LANGUAGES) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (JavaScript & Node.js) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A short guide to JavaScript in browsers and Node.js, including modern syntax,) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (asynchronous work, and web APIs.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Practice modules, objects, arrays, and functions.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Understand promises and async/await.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Use browser APIs or Node.js APIs in a small project.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (17) Tj ET
+endstream
+endobj
+38 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 37 0 R >>
+endobj
+39 0 obj
+<< /Length 1589 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (PROGRAMMING LANGUAGES) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (SQL \(Structured Query Language\)) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A practical overview of relational data and the SQL statements used to define, read,) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (and update it.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Model tables with keys and clear relationships.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Practice SELECT, filtering, joins, and aggregation.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Use transactions and parameterized queries.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (18) Tj ET
+endstream
+endobj
+40 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 39 0 R >>
+endobj
+41 0 obj
+<< /Length 1619 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (PROGRAMMING LANGUAGES) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Assembly \(x86 / ARM\)) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (An introduction to processor instructions, registers, memory, and the relationship) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (between assembly and compiled programs.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Identify registers, instructions, and addressing modes.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Compare x86 and ARM instruction-set concepts.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Study compiler output in a controlled learning environment.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (19) Tj ET
+endstream
+endobj
+42 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 41 0 R >>
+endobj
+43 0 obj
+<< /Length 1567 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (SCIENCE) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Physics) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A broad map of physics, from motion and energy to fields, waves, quantum ideas, and) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (the structure of the universe.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Begin with measurement, units, and vectors.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Connect forces and motion to conservation of energy.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Progress from waves and fields to modern physics.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (20) Tj ET
+endstream
+endobj
+44 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 43 0 R >>
+endobj
+45 0 obj
+<< /Length 1578 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (SCIENCE) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Chemistry) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A concise chemistry outline connecting atomic structure, the periodic table,) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (bonding, reactions, and laboratory safety.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Relate atomic structure to periodic trends.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Practice bonding, equations, and reaction quantities.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Use reliable procedures and safety guidance in labs.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (21) Tj ET
+endstream
+endobj
+46 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 45 0 R >>
+endobj
+47 0 obj
+<< /Length 1586 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (SCIENCE) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Biology & Earth Science) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (An introduction to living systems and Earth processes, from cells and ecosystems to) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (rocks, oceans, and climate.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Review cells, heredity, evolution, and ecosystems.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Connect geology, oceans, weather, and climate systems.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Interpret evidence from observations and data.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (22) Tj ET
+endstream
+endobj
+48 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 47 0 R >>
+endobj
+49 0 obj
+<< /Length 1600 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (HUMANITIES) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (History) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A guide to studying the past through context, chronology, primary sources, and the) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (comparison of different perspectives.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Place events in geographic and chronological context.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Distinguish primary sources from later interpretation.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Compare evidence and perspectives before drawing conclusions.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (23) Tj ET
+endstream
+endobj
+50 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 49 0 R >>
+endobj
+51 0 obj
+<< /Length 1588 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (MATHEMATICS) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Mathematics) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A flexible path through core mathematics, emphasizing clear definitions, worked) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (examples, practice, and connections between ideas.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Strengthen algebra and geometry foundations.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Build toward functions, calculus, and discrete math.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Use statistics to describe and question data.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (24) Tj ET
+endstream
+endobj
+52 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 51 0 R >>
+endobj
+53 0 obj
+<< /Length 1606 >>
+stream
+q 0.31 0.27 0.84 rg 0 760 612 32 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 48 724 Td (APRAX V1.2  /  2026-2027 STUDY GUIDE) Tj ET
+BT /F2 10 Tf 0.40 0.45 0.56 rg 48 690 Td (TECHNOLOGY) Tj ET
+BT /F2 24 Tf 0.10 0.14 0.23 rg 48 652 Td (Computer Science & Cybersecurity) Tj ET
+q 0.87 0.88 0.95 RG 48 613 m 564 613 l S Q
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 579 Td (At a glance) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 555 Td (A foundation for computing concepts, software design, networking, and responsible) Tj ET
+BT /F1 11 Tf 0.34 0.39 0.49 rg 48 538 Td (cybersecurity practice.) Tj ET
+BT /F2 13 Tf 0.10 0.14 0.23 rg 48 496 Td (A quick study outline) Tj ET
+q 0.31 0.27 0.84 rg 51 469 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 466 Td (Learn algorithms, data structures, and programming.) Tj ET
+q 0.31 0.27 0.84 rg 51 436 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 433 Td (Understand networks, systems, and secure design basics.) Tj ET
+q 0.31 0.27 0.84 rg 51 403 5 5 re f Q
+BT /F1 11 Tf 0.22 0.27 0.37 rg 66 400 Td (Follow legal, ethical, and responsible security practices.) Tj ET
+q 0.95 0.95 1 rg 48 110 516 74 re f Q
+BT /F2 10 Tf 0.31 0.27 0.84 rg 64 158 Td (STUDY TIP) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 137 Td (Write a short summary from memory, then check it against trusted sources.) Tj ET
+BT /F1 10 Tf 0.27 0.32 0.42 rg 64 120 Td (Use the links on Aprax for deeper reading and current reference material.) Tj ET
+q 0.87 0.88 0.95 RG 48 72 m 564 72 l S Q
+BT /F1 9 Tf 0.10 0.14 0.23 rg 48 50 Td (Aprax Learning Library  |  Brief reference guide) Tj ET
+BT /F2 9 Tf 0.31 0.27 0.84 rg 530 50 Td (25) Tj ET
+endstream
+endobj
+54 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 53 0 R >>
+endobj
+xref
+0 55
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000289 00000 n 
+0000000359 00000 n 
+0000000434 00000 n 
+0000002119 00000 n 
+0000002255 00000 n 
+0000003920 00000 n 
+0000004056 00000 n 
+0000005731 00000 n 
+0000005868 00000 n 
+0000007550 00000 n 
+0000007688 00000 n 
+0000009364 00000 n 
+0000009502 00000 n 
+0000011145 00000 n 
+0000011283 00000 n 
+0000012967 00000 n 
+0000013105 00000 n 
+0000014748 00000 n 
+0000014886 00000 n 
+0000016555 00000 n 
+0000016693 00000 n 
+0000018369 00000 n 
+0000018507 00000 n 
+0000020173 00000 n 
+0000020311 00000 n 
+0000021960 00000 n 
+0000022098 00000 n 
+0000023754 00000 n 
+0000023892 00000 n 
+0000025543 00000 n 
+0000025681 00000 n 
+0000027305 00000 n 
+0000027443 00000 n 
+0000029068 00000 n 
+0000029206 00000 n 
+0000030841 00000 n 
+0000030979 00000 n 
+0000032620 00000 n 
+0000032758 00000 n 
+0000034429 00000 n 
+0000034567 00000 n 
+0000036186 00000 n 
+0000036324 00000 n 
+0000037954 00000 n 
+0000038092 00000 n 
+0000039730 00000 n 
+0000039868 00000 n 
+0000041520 00000 n 
+0000041658 00000 n 
+0000043298 00000 n 
+0000043436 00000 n 
+0000045094 00000 n 
+trailer
+<< /Size 55 /Root 1 0 R >>
+startxref
+45232
+%%EOF

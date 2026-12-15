@@ -1,12 +1,12 @@
 {
   "name": "Aprax Learning Library",
   "short_name": "Aprax",
-  "description": "Aprax 2026-2027 multidisciplinary learning library",
+  "description": "Aprax v1.2, 2026-2027 multidisciplinary learning library",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#080b0f",
-  "theme_color": "#080b0f",
+  "background_color": "#f4f6fb",
+  "theme_color": "#4f46e5",
   "icons": [
     {
       "src": "aprax-icon.svg",

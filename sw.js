@@ -1,9 +1,10 @@
-const CACHE_NAME = "aprax-2026-2027-v1";
+const CACHE_NAME = "aprax-v1.2";
 const APP_FILES = [
   "./",
   "./index.html",
   "./manifest.json",
-  "./aprax-icon.svg"
+  "./aprax-icon.svg",
+  "./study-guides.pdf"
 ];
 
 self.addEventListener("install", (event) => {
