@@ -7,6 +7,7 @@
   <meta name="description" content="Aprax v1.2, a 2026-2027 multidisciplinary learning library">
   <meta name="application-version" content="1.2">
   <meta name="application-build" content="library-update-notice-20261215">
+  <meta name="application-cache" content="aprax-v1.2-update-notice">
   <title>Aprax — 2026-2027 Learning Library</title>
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="aprax-icon.svg" type="image/svg+xml">
@@ -56,6 +57,8 @@
     .install-btn { display: inline-flex; align-items: center; justify-content: center; cursor: pointer; background: linear-gradient(135deg, #5148d7, #7a4be0); border-color: transparent; color: #fff; padding-inline: 1rem; }
     .install-btn:hover { background: linear-gradient(135deg, #4037bd, #6538ca); color: #fff; }
     .install-help { flex-basis: 100%; color: var(--muted); font-size: 0.78rem; text-align: right; }
+    .update-status { background: #fff7e6; border-color: #f2d394; color: #825300; }
+    .update-status:hover { background: #ffefce; border-color: #e7c16b; color: #654100; }
     .update-notice { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 1100; width: min(440px, calc(100vw - 2rem)); padding: 1.15rem; background: #fff; border: 1px solid var(--border); border-top: 4px solid var(--accent); border-radius: 16px; box-shadow: 0 18px 55px rgba(27, 35, 72, 0.2); }
     .update-notice h2 { font-size: 1.05rem; margin-bottom: 0.35rem; }
     .update-notice p { color: var(--muted); font-size: 0.88rem; }
@@ -181,6 +184,7 @@
       <a href="#os-downloads" class="btn-nav">OS ISO Downloads</a>
       <a href="#languages" class="btn-nav">Programming Languages</a>
       <a href="#cheatsheets" class="btn-nav">Code Snippets</a>
+      <button id="update-status" class="btn-nav update-status" type="button" hidden>Update available</button>
       <button id="install-aprax" class="btn-nav install-btn" type="button">Install Aprax</button>
       <p id="install-help" class="install-help" aria-live="polite" hidden></p>
     </div>
@@ -739,10 +743,14 @@ audit_target(target, ports)</code></pre>
     const updateMessage = document.getElementById("update-message");
     const updateNowButton = document.getElementById("update-now");
     const updateLaterButton = document.getElementById("update-later");
+    const updateStatusButton = document.getElementById("update-status");
     const applicationBuild = document.querySelector('meta[name="application-build"]').content;
+    const applicationCache = document.querySelector('meta[name="application-cache"]').content;
     const updateGracePeriod = 3 * 24 * 60 * 60 * 1000;
+    const updateReminderSnooze = 12 * 60 * 60 * 1000;
     let updateWorker = null;
     let updateBuildId = null;
+    let updateExpiresAt = 0;
     let shouldReloadAfterUpdate = false;
 
     document.querySelectorAll(".card").forEach((card, index) => {
@@ -789,6 +797,15 @@ audit_target(target, ports)</code></pre>
 
     function handleWorkerMessage(event) {
       const update = event.data;
+      if (update?.type === "UPDATE_READY" && shouldReloadAfterUpdate) {
+        window.location.reload();
+        return;
+      }
+      if (update?.type === "UPDATE_ERROR") {
+        console.error("Aprax could not preserve the current offline version.", update.message);
+        updateMessage.textContent = "The current offline copy could not be preserved. You can still update now.";
+        return;
+      }
       if (update?.type !== "UPDATE_INFO" || update.buildId === applicationBuild) return;
 
       const releaseTime = Date.parse(update.releasedAt);
@@ -797,21 +814,41 @@ audit_target(target, ports)</code></pre>
         return;
       }
 
-      if (Date.now() >= releaseTime + updateGracePeriod) return;
-
-      const dismissedKey = `aprax-update-dismissed:${update.buildId}`;
-      if (sessionStorage.getItem(dismissedKey)) return;
-
       updateWorker = event.source;
       updateBuildId = update.buildId;
-      updateNotice.hidden = false;
+      updateExpiresAt = releaseTime + updateGracePeriod;
+      updateStatusButton.hidden = false;
+
+      updateWorker?.postMessage({
+        type: "DEFER_UPDATE",
+        buildId: updateBuildId,
+        cacheName: applicationCache
+      });
+
+      if (Date.now() >= updateExpiresAt) {
+        updateMessage.textContent = "You can keep using this version, or apply the update whenever you're ready.";
+        return;
+      }
+
+      const dismissedUntil = Number(localStorage.getItem(`aprax-update-dismissed:${updateBuildId}`) || 0);
+      if (dismissedUntil <= Date.now()) updateNotice.hidden = false;
     }
 
     updateLaterButton.addEventListener("click", () => {
       if (updateBuildId) {
-        sessionStorage.setItem(`aprax-update-dismissed:${updateBuildId}`, "true");
+        localStorage.setItem(
+          `aprax-update-dismissed:${updateBuildId}`,
+          String(Math.min(Date.now() + updateReminderSnooze, updateExpiresAt))
+        );
       }
       updateNotice.hidden = true;
+    });
+
+    updateStatusButton.addEventListener("click", () => {
+      if (Date.now() >= updateExpiresAt) {
+        updateMessage.textContent = "You can keep using this version, or apply the update whenever you're ready.";
+      }
+      updateNotice.hidden = false;
     });
 
     updateNowButton.addEventListener("click", async () => {
@@ -826,7 +863,10 @@ audit_target(target, ports)</code></pre>
       updateNowButton.disabled = true;
       updateLaterButton.disabled = true;
       updateMessage.textContent = "Installing the update...";
-      waitingWorker.postMessage({ type: "ACTIVATE_UPDATE" });
+      waitingWorker.postMessage({
+        type: "ACTIVATE_UPDATE",
+        alreadyActive: waitingWorker.state === "activated"
+      });
     });
 
     if (window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone) {
@@ -842,6 +882,8 @@ audit_target(target, ports)</code></pre>
       async function checkForServiceWorkerUpdate(registration) {
         if (registration.waiting) {
           registration.waiting.postMessage({ type: "GET_UPDATE_INFO" });
+        } else if (registration.active) {
+          registration.active.postMessage({ type: "GET_UPDATE_INFO" });
         }
         if (!navigator.onLine) return;
 
@@ -852,6 +894,8 @@ audit_target(target, ports)</code></pre>
         }
         if (registration.waiting) {
           registration.waiting.postMessage({ type: "GET_UPDATE_INFO" });
+        } else if (registration.active) {
+          registration.active.postMessage({ type: "GET_UPDATE_INFO" });
         }
       }
 
