@@ -3,7 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b0f">
+  <meta name="description" content="Aprax 2026-2027 multidisciplinary learning library">
   <title>Aprax — 2026-2027 Learning Library</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="aprax-icon.svg" type="image/svg+xml">
   <style>
     :root {
       --bg: #080b0f;
@@ -46,6 +50,7 @@
       font-size: 0.85rem; font-weight: 600; text-decoration: none; transition: 0.2s;
     }
     .btn-nav:hover { background: var(--accent); color: #000; }
+    .install-btn { display: none; cursor: pointer; }
 
     /* Hero */
     .hero { text-align: center; padding: 4rem 5% 2rem; max-width: 1000px; margin: 0 auto; }
@@ -146,6 +151,7 @@
       <a href="#os-downloads" class="btn-nav">OS ISO Downloads</a>
       <a href="#languages" class="btn-nav">Programming Languages</a>
       <a href="#cheatsheets" class="btn-nav">Code Snippets</a>
+      <button id="install-aprax" class="btn-nav install-btn" type="button">Install Aprax</button>
     </div>
   </header>
 
@@ -685,5 +691,34 @@ audit_target(target, ports)</code></pre>
     </div>
   </footer>
 
+  <script>
+    let installPrompt = null;
+    const installButton = document.getElementById("install-aprax");
+
+    window.addEventListener("beforeinstallprompt", (event) => {
+      event.preventDefault();
+      installPrompt = event;
+      installButton.style.display = "inline-block";
+    });
+
+    installButton.addEventListener("click", async () => {
+      if (!installPrompt) return;
+      installPrompt.prompt();
+      await installPrompt.userChoice;
+      installPrompt = null;
+      installButton.style.display = "none";
+    });
+
+    window.addEventListener("appinstalled", () => {
+      installPrompt = null;
+      installButton.style.display = "none";
+    });
+
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      });
+    }
+  </script>
 </body>
 </html>
